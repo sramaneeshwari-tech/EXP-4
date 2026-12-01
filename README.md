@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:Ramaneeshwari S** | | **Reg. No.:** | |
+| **Name:Ramaneeshwari S** | | **Reg. No.:26016508** | |
 |---|---|---|---|
 | **Date:21/11/26** | | **Batch / Section:** | |
 
